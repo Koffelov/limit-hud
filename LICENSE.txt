@@ -1,7 +1,7 @@
 LIMIT HUD
 Ограниченная лицензия на использование программы и материалов
 
-© 2026 Koffelov · KDRSH Games
+© 2026 Koffelov · Ishak Games
 Редакция 1.0 от 27 декабря 2026 года
 https://github.com/Koffelov/limit-hud
 

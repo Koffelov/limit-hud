@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/night.png">
-  <img width="100%" src="./assets/day.png" alt="Limit HUD · KDRSH Games. Пиксельная студия стримера с видом на город у воды.">
+  <img width="100%" src="./assets/day.png" alt="Limit HUD · Ishak Games. Пиксельная студия стримера с видом на город у воды.">
 </picture>
 
 <p align="center">
@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Koffelov/limit-hud/releases/latest/download/LimitHUD.exe"><img src="./assets/download.svg" width="248" alt="Скачать LimitHUD.exe для Windows"></a>
+  <a href="https://github.com/Koffelov/limit-hud/releases/latest/download/LimitHUD.exe"><img src="./assets/download.svg" width="248" alt="Скачать LimitHUD.exe для Windows"></a>&ensp;
+  <a href="https://donatex.gg/donate/username"><img src="./assets/donate.svg" width="273" alt="Поддержать Ishak Games на DonateX"></a>
 </p>
 
 <p align="center">
@@ -72,4 +73,4 @@ Limit HUD запрашивает лимит у локального прилож
 
 Limit HUD — независимый проект. Он не связан с OpenAI или OBS Project и не одобрен ими. Логотип ChatGPT и названия ChatGPT и Codex принадлежат OpenAI.
 
-<p align="center"><sub>Сделано для стримеров и их чатов · <a href="https://github.com/Koffelov">KDRSH Games</a></sub></p>
+<p align="center"><sub>Сделано для стримеров и их чатов · <a href="https://github.com/Koffelov">Ishak Games</a></sub></p>
