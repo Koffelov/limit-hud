@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="60" viewBox="0 0 300 60">
+  <title>Скачать для Windows</title>
+  <rect y="4" width="300" height="56" rx="15" fill="#143796"/>
+  <rect width="300" height="55" rx="15" fill="#245dff"/>
+  <path fill="#fff" d="M31 14h6v13h4v-4h5v6h-4v4h-5v4h-6v-4h-5v-4h-4v-6h5v4h4z"/>
+  <path fill="#a4daff" d="M21 38h26v4H21z"/>
+  <text x="62" y="35" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="20" fill="white">Скачать для Windows</text>
+</svg>
